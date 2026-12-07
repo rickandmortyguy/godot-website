@@ -34,7 +34,7 @@ layout: default
 				{% assign platform_info = site.data.download_platforms | find: "name", download.platform %}
 
 				<div class="main-download">
-					<a href="{{ download_url }}" class="btn btn-download btn-download-main{% if forloop.index > 1 %}2{% endif %}">
+					<a href="{{ download_url }}" class="btn btn-download btn-download-main{% if forloop.index > 1 %}2{% endif %}" title="Download Godot {{ stable_version.name }} for {{ page.platform }}">
 						<div class="download-title">
 							<img src="/assets/images/platforms/{{ page.platform | slugify }}.svg" alt="({{ page.platform }})">
 							Godot Engine{% if download.featured_flavor %} – {{ download.featured_flavor }}{% endif %}
